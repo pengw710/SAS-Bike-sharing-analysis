@@ -1,0 +1,126 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock rows with the project's column layout, standing in for the 3.5M-row Output.csv */
+5          data pw.bs;
+6            length Bike_number $8 Member_type $8 StartTimeSlot $13 Weekday $10;
+7            input Bike_number Duration End_station_number Member_type $ Month StartDate StartTime StartTimeSlot $ Start_station_number Weekday $;
+8            StartTimeSlot=translate(StartTimeSlot,' ','_');
+9            datalines;
+110        ;
+111        run;
+NOTE: a library was created by implicit reference at ./pw.
+
+NOTE: The data set PW.BS has 100 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112
+113        data pw.bs1;
+114         set pw.bs;
+115
+116          * Convert Start/End Station Number from numerical to categorical: PUT()
+117          https://documentation.sas.com/doc/en/pgmsascdc/9.4_3.5/lepg/n04koei84kuaodn1g21eyx4btome.htm
+118        ;
+119          Start_station = put(Start_station_number,best5.);
+120          End_station = put(End_station_number,best5.);
+121          drop Start_station_number End_station_number;
+122
+123          * Convert Month from Numerical to categorical: IF...ELSE IF;
+124          if Month=1 then Months="Jan";
+125           else if Month=2 then Months="Feb";
+126           else if Month=3 then Months="Mar";
+127           else if Month=4 then Months="Apr";
+128           else if Month=5 then Months="May";
+129           else if Month=6 then Months="Jun";
+130           else if Month=7 then Months="Jul";
+131           else if Month=8 then Months="Aug";
+132           else if Month=9 then Months="Sep";
+133           else if Month=10 then Months="Oct";
+134           else if Month=11 then Months="Nov";
+135           else Months="Dec";
+136          drop Month;
+137        Run;
+
+NOTE: There were 100 observations read from the data set PW.BS.
+NOTE: The data set PW.BS1 has 100 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+138        %macro levels (var);
+139        	ods select nlevels; *Use the NLEVELS option with the ODS SELECT statement to capture the
+140        						number of levels for a variable;
+141        	proc freq data=pw.bs1 nlevels;
+142           	tables &var;
+143        	title "Number of unique level for &var";
+144        	run; title;
+145        %mend levels;
+146        %levels(Bike_number);
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+147        %levels(Start_station);
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+148
+149        %MACRO THE_MOST (VAR);
+150        	proc freq data=pw.bs1 order=freq;
+151        	tables &VAR / noprint out=&VAR;
+152        	run;
+153
+154        	proc print data=&VAR;
+155        	title "The rank of &VAR";
+156        	run; title;
+157        %MEND;
+158        %THE_MOST(Weekday);
+NOTE: The data set WORK.WEEKDAY has 7 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+
+NOTE: There were 7 observations read from the data set WORK.WEEKDAY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+159        %THE_MOST(StartTimeSlot);
+NOTE: The data set WORK.STARTTIMESLOT has 5 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+
+NOTE: There were 5 observations read from the data set WORK.STARTTIMESLOT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+160        %THE_MOST(Months);
+NOTE: The data set WORK.MONTHS has 12 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+
+NOTE: There were 12 observations read from the data set WORK.MONTHS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

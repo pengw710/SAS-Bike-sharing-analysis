@@ -1,0 +1,109 @@
+                                                   The Jenner System               07:59 Sunday, December 13, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   PW.BS1          
+                                      Response Variable          Member_type     
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                   Response Profile              
+                                      Probability modeled is Member_type='Member'
+
+                                      Ordered Value  Member_type  Total Frequency
+                                      -------------  -----------  ---------------
+                                                  1  Member                    78
+                                                  2  Casual                    22
+
+                                                Class Level Information                                 
+
+                                                                   Design Variables
+                Class          Value                                                                    
+                -------------  -------------  --------  --------  --------  --------  --------  --------
+                Weekday        Friday                1         0         0         0         0         0
+                               Monday                0         1         0         0         0         0
+                               Saturday              0         0         1         0         0         0
+                               Sunday                0         0         0         1         0         0
+                               Thursday              0         0         0         0         1         0
+                               Tuesday               0         0         0         0         0         1
+                               Wednesday            -1        -1        -1        -1        -1        -1
+                StartTimeSlot  Afternoon             1         0         0         0                    
+                               Early Morning         0         1         0         0                    
+                               Evening               0         0         1         0                    
+                               Morning               0         0         0         1                    
+                               Rush Hour            -1        -1        -1        -1                    
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               107.382                   113.588
+                                  SC                109.987                   144.851
+                                  -2 Log L          105.382                    89.588
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     15.7931        11      0.1490
+                                   Score                10.2995        11      0.5037
+                                   Wald                 10.0472        11      0.5261
+
+                                               Type 3 Analysis of Effects             
+
+                                  Effect               DF  Wald Chi-Square  Pr > ChiSq
+                                  -------------  --------  ---------------  ----------
+                                  Duration              1           5.7547      0.0164
+                                  Weekday               6           3.1526      0.7895
+                                  StartTimeSlot         4           1.3076      0.8601
+
+                                       Analysis of Maximum Likelihood Estimates                           
+
+             Parameter                           DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+             -------------  -------------  --------  --------  --------------  ---------------  ----------
+             Intercept                            1    2.9641          0.7201          16.9461      <.0001
+             Duration                             1  -9.81E-4        4.089E-4           5.7547      0.0164
+             Weekday        Friday                1   -0.6987          0.6440           1.1772      0.2779
+             Weekday        Monday                1   -0.6258          0.5194           1.4519      0.2282
+             Weekday        Saturday              1    0.5495          0.7678           0.5123      0.4742
+             Weekday        Sunday                1    0.1622          1.0053           0.0260      0.8718
+             Weekday        Thursday              1   -0.2833          0.5959           0.2260      0.6345
+             Weekday        Tuesday               1    0.6202          1.0078           0.3788      0.5383
+             StartTimeSlot  Afternoon             1   -0.1609          0.5439           0.0875      0.7673
+             StartTimeSlot  Early Morning         1    0.7030          0.6813           1.0647      0.3022
+             StartTimeSlot  Evening               1   0.00591          0.5606           0.0001      0.9916
+             StartTimeSlot  Morning               1   -0.3144          0.4787           0.4313      0.5114
+
+                                                  Odds Ratio Estimates                                
+
+                                                                            95% Wald Confidence Limits
+                  Effect                                    Point Estimate                            
+                  ----------------------------------------  --------------  ------------  ------------
+                  Duration                                           0.999         0.998         1.000
+                  Weekday Friday vs Wednesday                        0.377         0.048         2.955
+                  Weekday Monday vs Wednesday                        0.406         0.062         2.655
+                  Weekday Saturday vs Wednesday                      1.315         0.140        12.341
+                  Weekday Sunday vs Wednesday                        0.893         0.061        13.058
+                  Weekday Thursday vs Wednesday                      0.572         0.078         4.182
+                  Weekday Tuesday vs Wednesday                       1.411         0.091        21.901
+                  StartTimeSlot Afternoon vs Rush Hour               1.075         0.183         6.319
+                  StartTimeSlot Early Morning vs Rush Hour           2.551         0.323        20.123
+                  StartTimeSlot Evening vs Rush Hour                 1.271         0.202         8.002
+                  StartTimeSlot Morning vs Rush Hour                 0.922         0.175         4.866
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      75.5  Somers' D     0.510
+                             Percent Discordant      24.5  Gamma         0.510
+                             Percent Tied             0.0  Tau-a         0.177
+                             Pairs                   1716  c             0.755
+
