@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_levels_the_most",
+  "notes": "lines 201-208 and 285-293: %levels and %THE_MOST; mock rows (100) replace the 3.5M-row Output.csv; analysis code unchanged",
+  "source_file": "Peng_SAS Project_Bike Sharing Analysis.sas",
+  "source_blob_sha": "aecb7b9b75baaa42216e2f23b258d2c917264fe8",
+  "source_commit": "aad9f984d51643d2d2b1bbbf8afbb0d3cc640ed6"
+}

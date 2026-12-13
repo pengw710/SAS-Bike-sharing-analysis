@@ -1,0 +1,111 @@
+                                                   The Jenner System               07:59 Sunday, December 13, 2026     1
+
+                                                  The TTEST Procedure
+                                                  Variable:  Duration
+
+                 Member_type  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 -----------  -------------  --------  --------  --------  --------  --------  --------
+                 Casual                            22    5541.3   18067.4    3852.0     489.0   86372.0
+                 Member                            78    1184.1     710.1   80.4085   67.0000    2462.0
+                 Diff (1-2)   Pooled                     4357.3    8387.2    2024.7                    
+                 Diff (1-2)   Satterthwaite              4357.3              3852.8                    
+
+                 Member_type  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 -----------  -------------  --------  --------  --------  --------  --------  --------
+                 Casual                        5541.3   -2469.3   13551.9   18067.4   13900.1   25819.4
+                 Member                        1184.1    1024.0    1344.2     710.1     613.5     843.2
+                 Diff (1-2)   Pooled           4357.3     339.3    8375.2    8387.2    7359.5    9751.2
+                 Diff (1-2)   Satterthwaite    4357.3   -3654.7   12369.2                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            98      2.15    0.0338
+                                 Satterthwaite  Unequal      21.018      1.13    0.2708
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        21        77    647.28    <.0001
+
+                                                   The Jenner System               07:59 Sunday, December 13, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                           
+
+                      Class       Levels  Values                                                  
+                      --------  --------  --------------------------------------------------------
+                      Weekday          7  Friday Monday Saturday Sunday Thursday Tuesday Wednesday
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                              Dependent Variable: Duration
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Weekday                  6  652500944.5108  108750157.4185       1.54     0.1738
+                    Error                   93 6567141875.9292   70614428.7734
+                    Corrected Total         99 7219642820.4400
+
+                                 R-Square: 0.0904  Root MSE: 8403.2392  Mean: 2142.6600
+
+
+                                              Scheffe's Test for Duration
+
+                             Alpha                                          0.05
+                             Error Degrees of Freedom                       93
+                             Error Mean Square                              70614428.773432
+                             Critical Value of F                            2.19768
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                        Difference
+                                Weekday                    Between     Simultaneous 95%
+                                Comparison                   Means     Confidence Limits
+
+                              Tuesday   - Friday       8110.1636   -5222.5250   21442.8523
+                              Tuesday   - Saturday     8435.0857   -4199.0645   21069.2359
+                              Tuesday   - Monday       8460.8417   -3024.3506   19946.0340
+                              Tuesday   - Thursday     8521.0222   -3514.0083   20556.0528
+                              Tuesday   - Wednesday    8631.5143   -4002.6359   21265.6645
+                              Tuesday   - Sunday       8870.1333   -5150.2529   22890.5196
+                              Friday    - Tuesday     -8110.1636  -21442.8523    5222.5250
+                              Friday    - Saturday      324.9221  -11969.6687   12619.5128
+                              Friday    - Monday        350.6780  -10759.8959   11461.2519
+                              Friday    - Thursday      410.8586  -11267.2050   12088.9222
+                              Friday    - Wednesday     521.3506  -11773.2401   12815.9414
+                              Friday    - Sunday        759.9697  -12955.2205   14475.1599
+                              Saturday  - Tuesday     -8435.0857  -21069.2359    4199.0645
+                              Saturday  - Friday       -324.9221  -12619.5128   11969.6687
+                              Saturday  - Monday         25.7560  -10236.1160   10287.6279
+                              Saturday  - Thursday       85.9365  -10787.8087   10959.6817
+                              Saturday  - Wednesday     196.4286  -11336.9199   11729.7770
+                              Saturday  - Sunday        435.0476  -12602.1149   13472.2101
+                              Monday    - Tuesday     -8460.8417  -19946.0340    3024.3506
+                              Monday    - Friday       -350.6780  -11461.2519   10759.8959
+                              Monday    - Saturday      -25.7560  -10287.6279   10236.1160
+                              Monday    - Thursday       60.1806   -9454.3465    9574.7076
+                              Monday    - Wednesday     170.6726  -10091.1994   10432.5446
+                              Monday    - Sunday        409.2917  -11517.7992   12336.3825
+                              Thursday  - Tuesday     -8521.0222  -20556.0528    3514.0083
+                              Thursday  - Friday       -410.8586  -12088.9222   11267.2050
+                              Thursday  - Saturday      -85.9365  -10959.6817   10787.8087
+                              Thursday  - Monday        -60.1806   -9574.7076    9454.3465
+                              Thursday  - Wednesday     110.4921  -10763.2531   10984.2373
+                              Thursday  - Sunday        349.1111  -12108.3290   12806.5512
+                              Wednesday - Tuesday     -8631.5143  -21265.6645    4002.6359
+                              Wednesday - Friday       -521.3506  -12815.9414   11773.2401
+                              Wednesday - Saturday     -196.4286  -11729.7770   11336.9199
+                              Wednesday - Monday       -170.6726  -10432.5446   10091.1994
+                              Wednesday - Thursday     -110.4921  -10984.2373   10763.2531
+                              Wednesday - Sunday        238.6190  -12798.5434   13275.7815
+                              Sunday    - Tuesday     -8870.1333  -22890.5196    5150.2529
+                              Sunday    - Friday       -759.9697  -14475.1599   12955.2205
+                              Sunday    - Saturday     -435.0476  -13472.2101   12602.1149
+                              Sunday    - Monday       -409.2917  -12336.3825   11517.7992
+                              Sunday    - Thursday     -349.1111  -12806.5512   12108.3290
+                              Sunday    - Wednesday    -238.6190  -13275.7815   12798.5434
+
+

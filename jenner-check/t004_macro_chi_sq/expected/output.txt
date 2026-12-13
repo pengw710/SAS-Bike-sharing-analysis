@@ -1,0 +1,122 @@
+                                                   The Jenner System               07:59 Sunday, December 13, 2026     1
+
+                                                   The FREQ Procedure
+
+                                            Table of Weekday by Member_type
+
+                                          Weekday     Member_type
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Casual  |Member  |  Total
+                                          ---------+--------+--------+
+                                          Friday   |      4 |      7 |     11
+                                                   |   4.00 |   7.00 |  11.00
+                                                   |  36.36 |  63.64 |
+                                                   |  18.18 |   8.97 |
+                                          ---------+--------+--------+
+                                          Monday   |      7 |     17 |     24
+                                                   |   7.00 |  17.00 |  24.00
+                                                   |  29.17 |  70.83 |
+                                                   |  31.82 |  21.79 |
+                                          ---------+--------+--------+
+                                          Saturday |      2 |     12 |     14
+                                                   |   2.00 |  12.00 |  14.00
+                                                   |  14.29 |  85.71 |
+                                                   |   9.09 |  15.38 |
+                                          ---------+--------+--------+
+                                          Sunday   |      1 |      8 |      9
+                                                   |   1.00 |   8.00 |   9.00
+                                                   |  11.11 |  88.89 |
+                                                   |   4.55 |  10.26 |
+                                          ---------+--------+--------+
+                                          Thursday |      4 |     14 |     18
+                                                   |   4.00 |  14.00 |  18.00
+                                                   |  22.22 |  77.78 |
+                                                   |  18.18 |  17.95 |
+                                          ---------+--------+--------+
+                                          Tuesday  |      2 |      8 |     10
+                                                   |   2.00 |   8.00 |  10.00
+                                                   |  20.00 |  80.00 |
+                                                   |   9.09 |  10.26 |
+                                          ---------+--------+--------+
+                                          Wednesday|      2 |     12 |     14
+                                                   |   2.00 |  12.00 |  14.00
+                                                   |  14.29 |  85.71 |
+                                                   |   9.09 |  15.38 |
+                                          ---------+--------+--------+
+                                          Total          22       78      100
+                                                      22.00    78.00   100.00
+
+                                     Statistics for Table of Weekday by Member_type
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     6      3.6576    0.7229
+                                 Likelihood Ratio Chi-Square    6      3.6634    0.7221
+                                 Mantel-Haenszel Chi-Square     1      1.6904    0.1935
+                                 Phi Coefficient                       0.1912
+                                 Contingency Coefficient               0.1878
+                                 Cramer's V                            0.1912
+
+            WARNING: 43% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   Sample Size = 100
+
+                                                   The Jenner System               07:59 Sunday, December 13, 2026     2
+
+                                                   The FREQ Procedure
+
+                                         Table of StartTimeSlot by Member_type
+
+                                        StartTimeSlot     Member_type
+
+                                        Frequency    |
+                                        Percent      |
+                                        Row Pct      |
+                                        Col Pct      |Casual  |Member  |  Total
+                                        -------------+--------+--------+
+                                        Afternoon    |      5 |     16 |     21
+                                                     |   5.00 |  16.00 |  21.00
+                                                     |  23.81 |  76.19 |
+                                                     |  22.73 |  20.51 |
+                                        -------------+--------+--------+
+                                        Early Morning|      2 |     16 |     18
+                                                     |   2.00 |  16.00 |  18.00
+                                                     |  11.11 |  88.89 |
+                                                     |   9.09 |  20.51 |
+                                        -------------+--------+--------+
+                                        Evening      |      5 |     16 |     21
+                                                     |   5.00 |  16.00 |  21.00
+                                                     |  23.81 |  76.19 |
+                                                     |  22.73 |  20.51 |
+                                        -------------+--------+--------+
+                                        Morning      |      7 |     19 |     26
+                                                     |   7.00 |  19.00 |  26.00
+                                                     |  26.92 |  73.08 |
+                                                     |  31.82 |  24.36 |
+                                        -------------+--------+--------+
+                                        Rush Hour    |      3 |     11 |     14
+                                                     |   3.00 |  11.00 |  14.00
+                                                     |  21.43 |  78.57 |
+                                                     |  13.64 |  14.10 |
+                                        -------------+--------+--------+
+                                        Total              22       78      100
+                                                        22.00    78.00   100.00
+
+                                  Statistics for Table of StartTimeSlot by Member_type
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     4      1.6937    0.7919
+                                 Likelihood Ratio Chi-Square    4      1.8804    0.7578
+                                 Mantel-Haenszel Chi-Square     1      0.1691    0.6809
+                                 Phi Coefficient                       0.1301
+                                 Contingency Coefficient               0.1291
+                                 Cramer's V                            0.1301
+
+            WARNING: 40% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   Sample Size = 100
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-13T07:59:47.375801Z",
+  "_captured_run_id": "r_6d85812c5d9c4d648b73e8b95b5573b6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set PW.BS has 100 observations and 10 variables.",
+    "NOTE: The data set PW.BS1 has 100 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
